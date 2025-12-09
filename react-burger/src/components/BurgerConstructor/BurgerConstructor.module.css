@@ -1,0 +1,50 @@
+.section {
+    width: 600px;
+    flex-shrink: 0;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .elementWrapper {
+    margin-left: 32px;
+  }
+  
+  .fillings {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: 464px;
+    overflow-y: auto;
+    padding-right: 8px;
+  }
+  
+  .fillings::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .fillings::-webkit-scrollbar-track {
+    background: #2F2F37;
+  }
+  
+  .fillings::-webkit-scrollbar-thumb {
+    background: #8585AD;
+    border-radius: 0;
+  }
+  
+  .total {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }

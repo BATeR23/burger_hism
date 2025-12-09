@@ -1,0 +1,32 @@
+.app {
+    min-height: 100vh;
+    background-color: #131316;
+    color: #f2f2f3;
+}
+
+.main {
+    padding: 0 20px;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
